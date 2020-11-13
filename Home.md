@@ -31,11 +31,10 @@ Es wird immer der Name aus dem Menü verwendet. Also darauf achten, das der Name
 Über die Leuchtschrift oben im Hauptmenü kann die Lichterkette aus und eingeschaltet werden.  
 
 Die einzelnen Settings können jeweils durch den "ändern" Button geändert werden:  
-
+Hier wird auch der Name des Menüpunkts/Modes vergeben.  
 ![Modes](https://github.com/manfred-hofmann/ESP8266-Lichterkette/blob/master/Modes.JPG)
 
-Hier wird auch der Name des Menüpunkts/Modes vergeben.  
-
+  
 Funktionen des angeschlossenen physikalischen Button:  
 
 * einmal kurz drücken: einen Menüpunkt weiter  
