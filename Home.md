@@ -15,6 +15,8 @@ Dann das WLAN "Lichterkette" z.B. mit dem Handy anwählen und im Netzwerk anmeld
 Nach kurzer Zeit wird die Webseite der Lichterkette geöffnet:   
 ![Hauptmenü](https://github.com/manfred-hofmann/ESP8266-Lichterkette/blob/master/Hauptmenue.JPG)  
 
+falls der Lichterkettentyp bei Dir passt, sollte nun auch bereits ein Regenbogen zu sehen sein!  
+
 Hier dann mit dem Schraubenschlüssel Button die WLAN Parameter des eigenen WLANs eingeben.  
 ![Einstellungen](https://github.com/manfred-hofmann/ESP8266-Lichterkette/blob/master/Einstellungen.JPG)  
 
