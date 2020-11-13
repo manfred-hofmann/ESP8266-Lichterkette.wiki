@@ -21,22 +21,23 @@ Hier dann mit dem Schraubenschlüssel Button die WLAN Parameter des eigenen WLAN
 ![Einstellungen](https://github.com/manfred-hofmann/ESP8266-Lichterkette/blob/master/Einstellungen.JPG)  
 
 Außerdem kann hier der Lichterkettentyp und die Anzahl der Pixel eingestellt werden.  
-Zusätzlich kann das Verhalten nach einem Stromausfall definiert werden.  
-Hier kann auch eingestellt werden, wieviel Alexa Geräte zur Verfügung gestellt werden.  
-Diese werden danach durch ein A vor der jeweiligen Zahl im Hauptmenü gekennzeichnet. (siehe oben beim Regenbogen)     
+Zusätzlich kann das Verhalten nach einem Stromausfall bestimmt werden.  
+Falls die Kette über die Alexa angesprochen werden soll, wird danach definiert, wieviel Alexa Geräte zur Verfügung gestellt werden sollen.  
+Es wird im Hauptmenü immer von oben nach unten gezählt.  
+Diese werden nach dem reboot durch ein A vor der jeweiligen Zahl im Hauptmenü gekennzeichnet. (siehe oben beim Regenbogen)     
 Nachdem die Alexa die Geräte gefunden hat ("Alexa suche Geräte"), kann durch z.B. "Alexa Regenbogen an" auf dem Regenbogen umgeschaltet werden.   
-Es wird immer der Name aus dem Menü verwendet. Also darauf achten, das der Name nicht doppelt vergeben wird ist.  
+Es wird immer der Name aus dem Menü verwendet. Also darauf achten, das der Name nicht doppelt vergeben wird.  
 
-Über die Leuchtschrift oben kann die Lichterkette aus und eingeschaltet werden.  
+Über die Leuchtschrift oben im Hauptmenü kann die Lichterkette aus und eingeschaltet werden.  
 
 Funktionen des Buttons:  
 
-* einmal kurz drücken: einen Settingpunkt weiter  
+* einmal kurz drücken: einen Menüpunkt weiter  
 * zweimal kurz drücken: Aus/Ein  
 * lang drücken: Verändern der Helligkeit  
 * einmal kurz und danach lang drücken: Verändern der Geschwindigkeit  
 
-Die einzelnen Settings können jeweils durch den ändern Button geändert werden:  
+Die einzelnen Settings können jeweils durch den "ändern" Button geändert werden:  
 
 ![Modes](https://github.com/manfred-hofmann/ESP8266-Lichterkette/blob/master/Modes.JPG)
 
