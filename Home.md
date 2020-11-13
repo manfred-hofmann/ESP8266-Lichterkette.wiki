@@ -30,7 +30,7 @@ Es wird immer der Name aus dem Menü verwendet. Also darauf achten, das der Name
 
 Über die Leuchtschrift oben im Hauptmenü kann die Lichterkette aus und eingeschaltet werden.  
 
-Funktionen des Buttons:  
+Funktionen des angeschlossenen physikalischen Button:  
 
 * einmal kurz drücken: einen Menüpunkt weiter  
 * zweimal kurz drücken: Aus/Ein  
