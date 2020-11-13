@@ -1,4 +1,4 @@
-## Eine Lichterkette mit bis zu 30 verschiedenen Settings, die alle vom User frei einstellbar sind.
+## Eine Lichterkette mit bis zu 30 verschiedenen Settings, die alle vom User frei einstellbar sind und auch über die Alexa ansprechbar sind.
 Ich verwende als ESP8266 einen WEMOS D1 mini.  
 Aber es funktioniert auch mit einem ESP8266-01. Allerdings gehen beim ESP8266-01 keine OTA-Uploads mehr, da beim ESP8266-01 der Speicher zu klein ist.  
 In der Configuration.h können folgende Parameter gepflegt werden:  
