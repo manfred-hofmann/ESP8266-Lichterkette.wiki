@@ -32,7 +32,8 @@ Nach kurzer Zeit wird die Webseite der Lichterkette geöffnet:
 
 falls der Lichterkettentyp bei Dir passt, sollte nun auch bereits ein Regenbogen zu sehen sein!  
 
-Hier dann mit dem Schraubenschlüssel Button die WLAN Parameter des eigenen WLANs (SID/Passwort) und der Hostname mit der die Lichterkette im Netzwerk erreichbar ist, eingeben.
+Hier dann mit dem Schraubenschlüssel Button die WLAN Parameter des eigenen WLANs (SID/Passwort) und  
+der Hostname mit der die Lichterkette im Netzwerk erreichbar ist, eingeben:  
 ![Einstellungen](https://github.com/manfred-hofmann/ESP8266-Lichterkette/blob/master/Einstellungen.JPG)  
 
 Außerdem kann hier der Lichterkettentyp und die Anzahl der Pixel eingestellt werden.  
