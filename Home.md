@@ -32,12 +32,12 @@ Nach kurzer Zeit wird die Webseite der Lichterkette geöffnet:
 
 falls der Lichterkettentyp bei Dir passt, sollte nun auch bereits ein Regenbogen zu sehen sein!  
 
-Hier dann mit dem Schraubenschlüssel Button die WLAN Parameter des eigenen WLANs eingeben (SID/Passwort).  
+Hier dann mit dem Schraubenschlüssel Button die WLAN Parameter des eigenen WLANs (SID/Passwort) und der Hostname mit der die Lichterkette im Netzwerk erreichbar ist, eingeben.
 ![Einstellungen](https://github.com/manfred-hofmann/ESP8266-Lichterkette/blob/master/Einstellungen.JPG)  
 
 Außerdem kann hier der Lichterkettentyp und die Anzahl der Pixel eingestellt werden.  
 Zusätzlich kann das Verhalten nach einem Stromausfall bestimmt werden.  
-Falls die Kette über die Alexa angesprochen werden soll, wird danach definiert, wieviel Alexa Geräte zur Verfügung gestellt werden sollen.  
+Falls die Kette über die Alexa angesprochen werden soll, wird hier definiert, wieviel Alexa Geräte zur Verfügung gestellt werden sollen.  
 Es wird im Hauptmenü immer von oben nach unten gezählt.  
 Diese werden nach dem reboot durch ein A vor der jeweiligen Zahl im Hauptmenü gekennzeichnet. (siehe oben beim Regenbogen)     
 Nachdem die Alexa die Geräte gefunden hat ("Alexa suche Geräte"), kann durch z.B. "Alexa Regenbogen an" auf dem Regenbogen umgeschaltet werden.   
@@ -46,7 +46,7 @@ Es wird immer der Name aus dem Menü verwendet. Also darauf achten, das der Name
 Über die Leuchtschrift oben im Hauptmenü kann die Lichterkette aus und eingeschaltet werden.  
 
 Die einzelnen Settings können jeweils durch den "ändern" Button geändert werden:  
-Hier wird auch der Name des Menüpunkts/Modes vergeben.  
+Hier wird auch der Name des Menüpunkts/Modes (gleichzeitig Alexa Name) vergeben.  
 ![Modes](https://github.com/manfred-hofmann/ESP8266-Lichterkette/blob/master/Modes.JPG)
 
   
