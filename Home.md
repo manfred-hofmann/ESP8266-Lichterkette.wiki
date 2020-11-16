@@ -23,8 +23,10 @@ In der Configuration.h können folgende Parameter gepflegt werden:
 
 Danach einfach den Sketch und SketchData Upload durchführen. 
 Bei der ersten Inbetriebnahme kann es eine Weile dauern, da erst mal versucht wird sich mit einem bestehenden WLAN zu verbinden. (ca. 60 sek). Solange blinkt die onboard LED.
-Danach wird der API-Mode gestartet und ein eigenes Lichterketten-WLAN geöffnet.  
+Danach wird der API-Mode gestartet und ein eigenes Lichterketten-WLAN geöffnet. 
+ 
 Dann das WLAN "Lichterkette" z.B. mit dem Handy anwählen und im Netzwerk anmelden auswählen.  
+
 Nach kurzer Zeit wird die Webseite der Lichterkette geöffnet:   
 ![Hauptmenü](https://github.com/manfred-hofmann/ESP8266-Lichterkette/blob/master/Hauptmenue.JPG)  
 
