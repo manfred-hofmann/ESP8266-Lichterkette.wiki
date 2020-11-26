@@ -50,7 +50,8 @@ Die einzelnen Settings können jeweils durch den "ändern" Button geändert werd
 Hier wird auch der Name des Menüpunkts/Modes (gleichzeitig Alexa Name) vergeben.  
 ![Modes](https://github.com/manfred-hofmann/ESP8266-Lichterkette/blob/master/Modes.JPG)
 
-  
+Der Button ist ein Taster der gegen Masse angeschlossen werden muss.  
+Je nach verwendeten Port ist ein Pullup Widerstand (10k) erforderlich. An D3 geht es auch ohne.)  
 Funktionen des angeschlossenen physikalischen Button:  
 
 * einmal kurz drücken: einen Menüpunkt weiter  
